@@ -11,14 +11,6 @@
 }
 
 .view__content {
-  &--vertical {
-    flex-direction: row;
-  }
-  @include viewport-tablet {
-    width: $width-content-tablet;
-    max-width: $width-content-max;
-    flex-direction: row;
-  }
   flex-direction: column;
   flex-wrap: wrap;
   display: flex;
@@ -28,28 +20,37 @@
   position: relative;
   padding: 20px 0 20px 20px;
   margin: 0 auto;
+  &--vertical {
+    flex-direction: row;
+  }
+  @include viewport-tablet {
+    width: $width-content-tablet;
+    max-width: $width-content-max;
+    flex-direction: row;
+  }
 }
+// one shared headline treatment for all sections (size/spacing from the
+// profiles section; print.scss overrides this for the CV)
 .view__headline {
-  @include viewport-tablet {
-    padding: 3rem 0 3rem 3rem;
-  }
-  font-family: $font-serif;
-  font-size: $fontsize-xxl;
-  text-align: center;
-  line-height: 1em;
-  font-weight:normal;
-  padding: 1rem 0 1.3rem 1rem;
-}
-.view__subline {
-  @include viewport-tablet {
-    padding: 3rem 0 3rem 3rem;
-  }
   font-family: $font-condensed;
-  font-size: $fontsize-l;
+  font-size: $fontsize-xxl;
+  font-weight: 500;
   text-align: center;
   line-height: 1em;
-  font-weight:normal;
-  padding: 1rem 0 1.3rem 1rem;
+  margin: 6rem 0 0 0;
+  padding: 1rem 0 1.3rem;
+
+  @include viewport-mobile {
+    font-size: $fontsize-xl;
+  }
+}
+// one-line intro under .view__headline (same pattern in every section)
+.view__subline {
+  max-width: 560px;
+  margin: 0 auto 3rem;
+  font-size: $fontsize-m;
+  line-height: 1.6em;
+  text-align: center;
 }
 .nowrap {
   flex-wrap: nowrap;
