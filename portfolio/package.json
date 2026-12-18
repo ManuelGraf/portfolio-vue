@@ -9,21 +9,24 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@tsparticles/slim": "^3.8.1",
-    "@tsparticles/vue3": "^3.0.1",
+    "@tsparticles/slim": "^4.6.0",
+    "@tsparticles/vue3": "^4.6.0",
     "document-offset": "^1.0.4",
-    "moment": "^2.30.1",
+    "moment": "^2.31.0",
     "screen-orientation": "^1.0.3",
     "viewport-size": "0.0.1",
-    "vue": "^3.5.13",
-    "vue-router": "^4.5.0",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.5",
     "vuex": "^4.1.0"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^5.2.1",
-    "sass": "^1.85.1",
-    "sharp": "^0.33.5",
-    "vite": "^6.2.0",
-    "vite-plugin-pwa": "^0.21.1"
+    "@vitejs/plugin-vue": "^6.1.2",
+    "sass": "^1.109.0",
+    "sharp": "^0.35.6",
+    "vite": "^8.4.4",
+    "vite-plugin-pwa": "^2.0.0"
+  },
+  "overrides": {
+    "glob": "^15.0.8"
   }
 }

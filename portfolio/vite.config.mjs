@@ -44,7 +44,6 @@ export default defineConfig({
           "global-builtin",
           "color-functions",
           "slash-div",
-          "mixed-decls",
           "legacy-js-api"
         ]
       }
